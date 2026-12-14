@@ -1,0 +1,51 @@
+Dread Drop artwork and audio
+
+Glass Water, Skull, and Droplet from Lucide, adapted to Android vector drawables.
+https://lucide.dev/icons/glass-water
+https://lucide.dev/icons/skull
+https://lucide.dev/icons/droplet
+https://lucide.dev/license
+
+ISC License
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+Skeleton engravings (CC BY 4.0):
+1. Skeleton engraving by D. M. Bonaveri, c. 1670. Credit: Wellcome Collection.
+https://commons.wikimedia.org/wiki/File:A_human_skeleton,_seen_from_the_front,_resting_the_bones_of_Wellcome_V0007798.jpg
+2. Allegory of death; skeleton, c. 1600. Credit: Wellcome Collection.
+https://commons.wikimedia.org/wiki/File:Allegory_of_death;_skeleton,_c.1600_Wellcome_L0014669.jpg
+3. A man, half human and half skeleton. Etching. Credit: Wellcome Collection.
+https://commons.wikimedia.org/wiki/File:A_man,_half_human_and_half_skeleton._Etching._Wellcome_V0042173.jpg
+https://creativecommons.org/licenses/by/4.0/
+
+Haunted alarm audio:
+- "Classic Horror 3" (ISRC USUAN1100469) by Kevin MacLeod (incompetech.com).
+  Licensed under Creative Commons: By Attribution 3.0 License.
+  https://commons.wikimedia.org/wiki/File:Classic_Horror_3_(ISRC_USUAN1100469).mp3
+  https://creativecommons.org/licenses/by/3.0/
+- "Come Play with Me" (ISRC USUAN1400042) by Kevin MacLeod (incompetech.com).
+  Licensed under Creative Commons: By Attribution 3.0 License.
+  https://commons.wikimedia.org/wiki/File:Come_Play_with_Me_(ISRC_USUAN1400042).mp3
+  https://creativecommons.org/licenses/by/3.0/
+- "Knocking on wood or door" by stephan. Public Domain.
+  https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg
+- "Door handle creaking". Public Domain.
+  https://commons.wikimedia.org/wiki/File:Door_handle_creaking.ogg
+- "Synthetic bell sound" by Achim55. CC0 Public Domain.
+  https://commons.wikimedia.org/wiki/File:Synthetic_bell_sound.ogg
+- "Clock (tic tac)". CC0 Public Domain.
+  https://commons.wikimedia.org/wiki/File:Clock_(tic_tac).ogg
+- "Howling wind". CC0 Public Domain.
+  https://commons.wikimedia.org/wiki/File:Howling_wind.ogg
